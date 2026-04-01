@@ -1606,3 +1606,53 @@
 [2026-04-01T22:44:00.005Z] 
 [2026-04-01T22:44:00.006Z] ➜  Local:   http://localhost:3000/
 [2026-04-01T22:44:00.007Z] ➜  Network: use --host to expose
+[2026-04-01T22:44:09.222Z] Starting dev server with command: pnpm run dev
+[2026-04-01T22:44:09.615Z] 
+[2026-04-01T22:44:09.615Z] > nexus-erp@1.0.0 dev /home/ubuntu/nexus-erp
+[2026-04-01T22:44:09.616Z] > vite
+[2026-04-01T22:44:09.616Z] 
+[2026-04-01T22:44:09.885Z] 
+[2026-04-01T22:44:09.886Z] VITE v5.4.21  ready in 229 ms
+[2026-04-01T22:44:09.886Z] 
+[2026-04-01T22:44:09.886Z] ➜  Local:   http://localhost:3000/
+[2026-04-01T22:44:09.887Z] ➜  Network: use --host to expose
+[2026-04-01T22:44:19.347Z] Starting dev server with command: pnpm run dev
+[2026-04-01T22:44:19.731Z] 
+[2026-04-01T22:44:19.732Z] > nexus-erp@1.0.0 dev /home/ubuntu/nexus-erp
+[2026-04-01T22:44:19.732Z] > vite
+[2026-04-01T22:44:19.732Z] 
+[2026-04-01T22:44:20.002Z] 
+[2026-04-01T22:44:20.002Z] VITE v5.4.21  ready in 230 ms
+[2026-04-01T22:44:20.003Z] 
+[2026-04-01T22:44:20.003Z] ➜  Local:   http://localhost:3000/
+[2026-04-01T22:44:20.004Z] ➜  Network: use --host to expose
+[2026-04-01T22:44:29.362Z] Starting dev server with command: pnpm run dev
+[2026-04-01T22:44:29.700Z] 
+[2026-04-01T22:44:29.701Z] > nexus-erp@1.0.0 dev /home/ubuntu/nexus-erp
+[2026-04-01T22:44:29.701Z] > vite
+[2026-04-01T22:44:29.702Z] 
+[2026-04-01T22:44:29.957Z] 
+[2026-04-01T22:44:29.957Z] VITE v5.4.21  ready in 220 ms
+[2026-04-01T22:44:29.958Z] 
+[2026-04-01T22:44:29.958Z] ➜  Local:   http://localhost:3000/
+[2026-04-01T22:44:29.959Z] ➜  Network: use --host to expose
+[2026-04-01T22:44:39.239Z] Starting dev server with command: pnpm run dev
+[2026-04-01T22:44:39.641Z] 
+[2026-04-01T22:44:39.642Z] > nexus-erp@1.0.0 dev /home/ubuntu/nexus-erp
+[2026-04-01T22:44:39.642Z] > vite
+[2026-04-01T22:44:39.643Z] 
+[2026-04-01T22:44:39.903Z] 
+[2026-04-01T22:44:39.904Z] VITE v5.4.21  ready in 220 ms
+[2026-04-01T22:44:39.904Z] 
+[2026-04-01T22:44:39.904Z] ➜  Local:   http://localhost:3000/
+[2026-04-01T22:44:39.905Z] ➜  Network: use --host to expose
+[2026-04-01T22:44:49.002Z] Starting dev server with command: pnpm run dev
+[2026-04-01T22:44:49.362Z] 
+[2026-04-01T22:44:49.362Z] > nexus-erp@1.0.0 dev /home/ubuntu/nexus-erp
+[2026-04-01T22:44:49.363Z] > vite
+[2026-04-01T22:44:49.363Z] 
+[2026-04-01T22:44:49.660Z] 
+[2026-04-01T22:44:49.661Z] VITE v5.4.21  ready in 257 ms
+[2026-04-01T22:44:49.661Z] 
+[2026-04-01T22:44:49.661Z] ➜  Local:   http://localhost:3000/
+[2026-04-01T22:44:49.662Z] ➜  Network: use --host to expose
