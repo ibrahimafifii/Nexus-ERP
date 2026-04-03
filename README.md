@@ -1,2 +1,0 @@
-# Nexus-ERP
-EEP System
